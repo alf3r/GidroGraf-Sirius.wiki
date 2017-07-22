@@ -1,6 +1,4 @@
-# Welcome to the GidroGraf-Sirius wiki!
-The project's mission is to provide a vision to underwater unmanned-vehicle. It consists of several applications:  
-1. Manipulate underwater sonar from central processing unit of UAV 
-2. Store acoustic data
-3. Search for objects in acoustic data
- 
+# Проект Gidro-Graf Sirius!
+Цель проекта - создание программы для автоматического обнаружения подводных объектов при работе с гидролокатором бокового обзора.
+Программа написана на языке Python 3.5 с использованием стандартных библиотек Python и OpenCV.
+ Ниже приведены изображения, показывающие найденные объекты:
