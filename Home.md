@@ -4,4 +4,4 @@
 Программа написана на языке Python 3.5 с использованием стандартных библиотек Python и OpenCV. 
 
 Ниже приведены изображения, показывающие найденные объекты:
-![]((http://cdn1.savepice.ru/uploads/2017/7/22/d7d68cb76c07a0d3b25b5516202208e9-full.png))
+![](http://cdn1.savepice.ru/uploads/2017/7/22/d7d68cb76c07a0d3b25b5516202208e9-full.png)
